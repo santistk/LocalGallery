@@ -1,0 +1,10 @@
+C:\USPG\Programación IV\UspgLocalGalleryLab\UspgLocalGalleryLab_copy\src\main\java\com\darwinruiz\uspglocalgallerylab\controllers\DeleteServlet.java
+C:\USPG\Programación IV\UspgLocalGalleryLab\UspgLocalGalleryLab_copy\src\main\java\com\darwinruiz\uspglocalgallerylab\controllers\ListServlet.java
+C:\USPG\Programación IV\UspgLocalGalleryLab\UspgLocalGalleryLab_copy\src\main\java\com\darwinruiz\uspglocalgallerylab\controllers\UploadServlet.java
+C:\USPG\Programación IV\UspgLocalGalleryLab\UspgLocalGalleryLab_copy\src\main\java\com\darwinruiz\uspglocalgallerylab\controllers\ViewServlet.java
+C:\USPG\Programación IV\UspgLocalGalleryLab\UspgLocalGalleryLab_copy\src\main\java\com\darwinruiz\uspglocalgallerylab\dto\UploadResult.java
+C:\USPG\Programación IV\UspgLocalGalleryLab\UspgLocalGalleryLab_copy\src\main\java\com\darwinruiz\uspglocalgallerylab\repositories\IFileRepository.java
+C:\USPG\Programación IV\UspgLocalGalleryLab\UspgLocalGalleryLab_copy\src\main\java\com\darwinruiz\uspglocalgallerylab\repositories\LocalFileRepository.java
+C:\USPG\Programación IV\UspgLocalGalleryLab\UspgLocalGalleryLab_copy\src\main\java\com\darwinruiz\uspglocalgallerylab\services\ImageService.java
+C:\USPG\Programación IV\UspgLocalGalleryLab\UspgLocalGalleryLab_copy\src\main\java\com\darwinruiz\uspglocalgallerylab\util\ImageValidator.java
+C:\USPG\Programación IV\UspgLocalGalleryLab\UspgLocalGalleryLab_copy\src\main\java\com\darwinruiz\uspglocalgallerylab\util\NamePolicy.java
